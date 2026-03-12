@@ -3,7 +3,7 @@ entries:
   mustafa:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-03-12T08:44:47.322067489Z"
+    created: "2026-03-12T08:57:17.200757605Z"
     description: A Helm chart for Kubernetes
     digest: 30fb2cf892d56f01941fb14c926c490d580b3c54c9d13b38a94e98eaa619e8bb
     name: mustafa
@@ -11,4 +11,14 @@ entries:
     urls:
     - mustafa-0.1.0.tgz
     version: 0.1.0
-generated: "2026-03-12T08:44:47.321489812Z"
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-03-12T08:57:17.20118206Z"
+    description: A Helm chart for Kubernetes
+    digest: 30fb2cf892d56f01941fb14c926c490d580b3c54c9d13b38a94e98eaa619e8bb
+    name: mustafa
+    type: application
+    urls:
+    - myone/mustafa-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-12T08:57:17.199747466Z"
